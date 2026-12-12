@@ -1,7 +1,6 @@
 # Awesome Open Source Museum [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
-> A curated list of open source museum software & data initiatives
 
-A curated list of open source software and data initiatives that enable museums to independently create, manage, and update digital systems for collections, exhibitions, and visitor engagement.
+> Open source software and open data for museums to run their own digital systems for collections, exhibitions, and visitor engagement.
 
 ## Contents
 
