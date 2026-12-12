@@ -50,3 +50,7 @@
 ## Contributing
 
 Contributions welcome! Read the [contribution guidelines](contributing.md) first.
+
+## Footnotes
+
+Maintained by [SmartCompanion](https://smartcompanion.app).
