@@ -42,6 +42,7 @@
 
 - [Art Institute of Chicago API Data](https://github.com/art-institute-of-chicago/api-data) - Data dump of the Art Institute of Chicago's public API, including artworks, artists, and exhibitions.
 - [Awesome Historical Maps](https://github.com/stark1tty/awesome-historical-maps) - Map collections, search tools, research guides, and resources for exploring historical maps and cartography.
+- [Chronological Norse & Greek Mythology Entity Graph](https://doi.org/10.5281/zenodo.25115533) - Open knowledge graph of Greek and Norse mythology with 96 entities, 161 relationships and a 16-row chronology, as CSV, JSON and a Frictionless datapackage (CC BY 4.0).
 - [Cleveland Museum of Art Open Access](https://github.com/ClevelandMuseumArt/openaccess) - CC0 dataset of the Cleveland Museum of Art's collection, with object metadata and image links.
 - [Islam Museum Dataset](https://github.com/amado2k5/islam-museum) - Open knowledge graph of Islamic history behind islam.museum: tens of thousands of sourced records (people, places, events, concepts, objects and texts) as YAML with a free JSON API; data CC0, prose in Arabic, English and Urdu.
 - [The Metropolitan Museum of Art Open Access](https://github.com/metmuseum/openaccess) - CC0 dataset with information on more than 470,000 artworks in The Met's collection.
